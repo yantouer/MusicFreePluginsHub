@@ -12,6 +12,11 @@
       "version": "0.0.0"
     },
     {
+      "name": "歌词千寻",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/geciqianxun/index.js",
+      "version": "0.0.0"
+    },
+    {
       "name": "Navidrome",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/navidrome/index.js",
       "version": "0.0.0"
@@ -19,6 +24,11 @@
     {
       "name": "suno",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/suno/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "udio",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/udio/index.js",
       "version": "0.0.0"
     },
     {
@@ -85,6 +95,11 @@
       "name": "书音FM",
       "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/shuyinfm.js",
       "version": "0.3.6"
+    },
+    {
+      "name": "5sing",
+      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/5sing.js",
+      "version": "0.0.3"
     },
     {
       "name": "好听轻音乐",
